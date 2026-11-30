@@ -1,0 +1,49 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
+
+class Product extends Model
+{
+    use HasFactory;
+
+    /**
+     * Danh sách các cột được phép gán giá trị hàng loạt (Mass Assignment)
+     */
+    protected $fillable = [
+        'name',
+        'sku',
+        'category',
+        'brand',
+        'price',
+        'import_price',
+        'stock',
+        'stock_status',
+        'primary_image',
+        'gallery',
+        'short_description',
+        'description',
+        'is_visible',
+    ];
+
+    protected $casts = [
+        'gallery' => 'array',
+        'is_visible' => 'boolean',
+    ];
+
+    public function getImageUrlAttribute()
+    {
+        if (! $this->primary_image) {
+            return null;
+        }
+        if (Str::startsWith($this->primary_image, ['http://', 'https://'])) {
+            return $this->primary_image;
+        }
+
+        return Storage::url($this->primary_image);
+    }
+}

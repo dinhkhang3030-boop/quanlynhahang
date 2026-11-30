@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.4.2/dist/cdn.min.js"></script>
+</head>
+<body>
+    <div x-data="testData()">
+        <h1>My Alpine Test</h1>
+        <template x-for="item in cart" :key="item.id">
+            <div>
+                <span x-text="item.name"></span>
+                <input type="number" x-model.number="item.quantity" @change="console.log(item.quantity)">
+            </div>
+        </template>
+    </div>
+    <script>
+        function testData() {
+            return {
+                cart: [{id: 1, name: 'Item 1', quantity: 1}]
+            }
+        }
+    </script>
+</body>
+</html>

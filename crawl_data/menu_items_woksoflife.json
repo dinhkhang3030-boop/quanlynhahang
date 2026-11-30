@@ -1,0 +1,212 @@
+[
+  {
+    "menu_category_id": 1,
+    "name": "Cantonese Spring Rolls",
+    "price": 95000.0,
+    "description": "Món Cantonese Spring Rolls chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/09/spring-rolls-3.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Egg Tarts (Dan Tat)",
+    "price": 90000.0,
+    "description": "Món Egg Tarts (Dan Tat) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2021/01/chinese-egg-tarts-dan-tat-19.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Fried Milk (炸鲜奶)",
+    "price": 80000.0,
+    "description": "Món Fried Milk (炸鲜奶) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2026/06/fried-milk-6.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Milk Pudding",
+    "price": 95000.0,
+    "description": "Món Milk Pudding chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2026/06/cantonese-milk-pudding-4.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Ham Sui Gok (咸水角) – Fried Glutinous Rice Dumplings",
+    "price": 60000.0,
+    "description": "Món Ham Sui Gok (咸水角) – Fried Glutinous Rice Dumplings chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2026/03/ham-sui-gok-25.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Siu Mai with Pork & Shrimp",
+    "price": 90000.0,
+    "description": "Món Siu Mai with Pork & Shrimp chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2023/07/siu-mai-2-1.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Steamed Crystal Dumplings",
+    "price": 90000.0,
+    "description": "Món Steamed Crystal Dumplings chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2021/12/gluten-free-dumpling-wrappers-16.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Chinese Curry Puffs with Beef",
+    "price": 85000.0,
+    "description": "Món Chinese Curry Puffs with Beef chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2016/06/curry-puffs-6.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Chinese BBQ Pork Buns (Baked Char Siu Bao Recipe)",
+    "price": 75000.0,
+    "description": "Món Chinese BBQ Pork Buns (Baked Char Siu Bao Recipe) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2020/11/char-siu-bao-28.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Sesame Balls",
+    "price": 60000.0,
+    "description": "Món Sesame Balls chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2020/10/sesame-balls-24.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "White Sugar Sponge Cake (Bai Tang Gao – 白糖糕)",
+    "price": 100000.0,
+    "description": "Món White Sugar Sponge Cake (Bai Tang Gao – 白糖糕) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2020/08/bai-tang-gao-white-sugar-sponge-cake-5.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Watercress Steamed Meatballs",
+    "price": 70000.0,
+    "description": "Món Watercress Steamed Meatballs chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/11/chinese-steamed-meatballs-24.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Soup Dumplings (Xiaolongbao – 小笼包)",
+    "price": 60000.0,
+    "description": "Món Soup Dumplings (Xiaolongbao – 小笼包) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2014/08/shanghai-soup-dumpling-12.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Steamed Pork Buns (Baozi)",
+    "price": 105000.0,
+    "description": "Món Steamed Pork Buns (Baozi) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/06/pork-baozi-11.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "20-Minute Congee (皮蛋瘦肉粥)",
+    "price": 85000.0,
+    "description": "Món 20-Minute Congee (皮蛋瘦肉粥) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2016/10/congee-recipe-2.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Zhaliang (Fried Dough Rice Noodle Rolls)",
+    "price": 95000.0,
+    "description": "Món Zhaliang (Fried Dough Rice Noodle Rolls) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/04/zhaliang-recipe-dim-sum-15.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Shrimp Rice Noodle Rolls (Shrimp Cheung Fun or “Ha Cheung”)",
+    "price": 75000.0,
+    "description": "Món Shrimp Rice Noodle Rolls (Shrimp Cheung Fun or “Ha Cheung”) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/03/shrimp-rice-rolls.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Ma Lai Go Chinese Steamed Cake",
+    "price": 95000.0,
+    "description": "Món Ma Lai Go Chinese Steamed Cake chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/01/ma-lai-go-18.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Shumai",
+    "price": 60000.0,
+    "description": "Món Shumai chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/01/shumai-13.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Steamed BBQ Pork Buns (Char Siu Bao) Recipe",
+    "price": 105000.0,
+    "description": "Món Steamed BBQ Pork Buns (Char Siu Bao) Recipe chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/05/steamed-bbq-pork-buns-11.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Cantonese Cha Guo Savory Rice Cakes",
+    "price": 85000.0,
+    "description": "Món Cantonese Cha Guo Savory Rice Cakes chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2019/01/cha-guo-33.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Jianshui Zong (Alkaline Rice Dumplings – 碱水粽)",
+    "price": 100000.0,
+    "description": "Món Jianshui Zong (Alkaline Rice Dumplings – 碱水粽) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2017/05/alkaline-zongzi-24.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Steamed Vegetable Buns",
+    "price": 55000.0,
+    "description": "Món Steamed Vegetable Buns chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2017/01/vegetable-buns-11.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Chinese Sausage Buns (Lop Cheung Bao)",
+    "price": 55000.0,
+    "description": "Món Chinese Sausage Buns (Lop Cheung Bao) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2016/10/chinese-sausage-buns-9.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Cantonese Steamed Custard Buns (Nai Wong Bao)",
+    "price": 105000.0,
+    "description": "Món Cantonese Steamed Custard Buns (Nai Wong Bao) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2016/09/nai-wong-bao-16.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Easy Chinese Yu Choy Sum",
+    "price": 95000.0,
+    "description": "Món Easy Chinese Yu Choy Sum chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/12/choy-sum-6.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Har Gow (Dim Sum Shrimp Dumplings)",
+    "price": 110000.0,
+    "description": "Món Har Gow (Dim Sum Shrimp Dumplings) chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/09/har-gow-7.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Dim Sum Steamed Beef Short Ribs with Black Pepper",
+    "price": 110000.0,
+    "description": "Món Dim Sum Steamed Beef Short Ribs with Black Pepper chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/09/dim-sum-beef-short-ribs-2.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Vegetable Dumplings",
+    "price": 65000.0,
+    "description": "Món Vegetable Dumplings chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/09/vegetable-dumplings-12.jpg"
+  },
+  {
+    "menu_category_id": 1,
+    "name": "Chinese Stuffed Peppers",
+    "price": 85000.0,
+    "description": "Món Chinese Stuffed Peppers chế biến chuẩn vị ẩm thực Trung Hoa tại Nhà hàng Tam Thanh.",
+    "image": "https://thewoksoflife.com/wp-content/uploads/2015/06/chinese-stuffed-peppers-12.jpg"
+  }
+]
