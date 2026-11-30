@@ -17,7 +17,7 @@
             
             <!-- Image Side -->
             <div class="w-full md:w-1/2 relative bg-black h-80 md:h-auto min-h-[400px]">
-                <img src="{{ $product->image_url }}" alt="{{ $product->name }}" class="absolute inset-0 w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500">
+                <img src="{{ $product->image_url }}" alt="{{ $product->name }}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop';" class="absolute inset-0 w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500">
             </div>
             
             <!-- Content Side -->

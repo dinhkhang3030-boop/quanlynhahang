@@ -38,12 +38,12 @@ class Product extends Model
     public function getImageUrlAttribute()
     {
         if (! $this->primary_image) {
-            return null;
+            return 'https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop';
         }
         if (Str::startsWith($this->primary_image, ['http://', 'https://'])) {
             return $this->primary_image;
         }
 
-        return Storage::url($this->primary_image);
+        return url('storage/' . ltrim($this->primary_image, '/'));
     }
 }

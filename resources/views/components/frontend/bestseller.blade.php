@@ -44,6 +44,7 @@
                     @if($product->image_url)
                         <img src="{{ $product->image_url }}" 
                              alt="{{ $product->name }}" 
+                             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=2070&auto=format&fit=crop';"
                              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                     @else
                         <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=2070&auto=format&fit=crop" 

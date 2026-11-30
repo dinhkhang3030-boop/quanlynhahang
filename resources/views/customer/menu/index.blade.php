@@ -52,7 +52,7 @@
                         <!-- Image -->
                         <div class="aspect-w-4 aspect-h-3 bg-[#0D0D0D] relative overflow-hidden">
                             @if($product->image_url)
-                                <img src="{{ $product->image_url }}" alt="{{ $product->name }}" class="w-full h-56 object-cover object-center group-hover:scale-105 transition duration-500 opacity-90 group-hover:opacity-100">
+                                <img src="{{ $product->image_url }}" alt="{{ $product->name }}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop';" class="w-full h-56 object-cover object-center group-hover:scale-105 transition duration-500 opacity-90 group-hover:opacity-100">
                             @else
                                 <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop" alt="Placeholder" class="w-full h-56 object-cover object-center group-hover:scale-105 transition duration-500 opacity-80">
                             @endif

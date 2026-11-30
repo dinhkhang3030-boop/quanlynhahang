@@ -21,6 +21,20 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Phục vụ ảnh trực tiếp nếu symlink hoặc web server bị chặn
+Route::get('/storage/{path}', function ($path) {
+    $paths = [
+        public_path('storage/' . $path),
+        storage_path('app/public/' . $path),
+    ];
+    foreach ($paths as $file) {
+        if (file_exists($file) && !is_dir($file)) {
+            return response()->file($file);
+        }
+    }
+    abort(404);
+})->where('path', '.*');
+
 // 1. NHÓM ROUTE CÔNG KHAI: Khách vãng lai và mọi người dùng đều có quyền xem
 Route::get('/products', [ProductController::class, 'index'])
     ->name('products.index');
